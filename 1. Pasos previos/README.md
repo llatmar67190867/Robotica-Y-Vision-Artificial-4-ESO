@@ -396,7 +396,7 @@ Ahora, hacemos que este bucle inicie cuando ``pos=180``, mantenemos el bucle has
 
 Como añadir nuevo respecto al reto anterior antes del ``void setup``, solo añadimos la variable ``int pos=0``. 
 
-Después, en el ``void setup`` es igual que en el anterior
+Después, en el ``void setup`` es igual que en el anterior.
 
 Y, finalmente, en el ``void loop``, añadimos nuestros dos bucles ``for`` que he explicado antes.
 
@@ -416,6 +416,13 @@ Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cam
 [![](https://img.youtube.com/vi/lh7oWVTUD3k/0.jpg)](https://www.youtube.com/watch?v=lh7oWVTUD3k)
 
 # Reto no dirigido 5: Control de servomotor con un potenciómetro
+Estos dos últimos retos no dirigidos son bastante sencillos. En este, debemos controlar un servomotor a través de un potenciómetro, con el mapeado, elementos que ya conocemos, así que su explicación será rápida. Como ya sabemos, el mapeado transforma los valores del servomotor, en este caso, respecto a los valores del potenciómetro, por lo tanto, conforme vaya aumentando o disminuyendo los valores del potenciómetro, los grados del servomotor harán lo mismo.
+
+Antes de nada, incluimos la librería del servo, las variables correspondientes del servo y las del potenciómetro, que como ya sabemos son las del pin del potenciómetro, donde metemos los valores de su lectura y la del mapeado que vamos a realizar. 
+
+En el ``void setup``, indicamos únicamente el pin del servo, como hemos hecho en los anteriores retos.
+
+Para terminar, en el ``void loop``, metemos en la variable que hemos creado para la lectura del potenciómetro eso mismo. Después, realizamos el mapeado de los valores del servo y el potenciómetro, quedando así: ``pos=map(valorpot, 0, 1023, 0, 180);``. Ya, para terminar, le decimos al servo que se coloque en los grados que se indiquen a través del mapeado, metiendo entre los paréntesis el nombre de la variable donde hemos metido el mapeo, en este caso: ``manolito.write (pos);``. Ponemos un delay de 500 milisegundos o más y cerramos el código.
 
 El código completo quedaría de la siguiente manera:
 
@@ -434,6 +441,13 @@ Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cam
 [![](https://img.youtube.com/vi/Kdh4P1TnQ9A/0.jpg)](https://www.youtube.com/watch?v=Kdh4P1TnQ9A)
 
 # Reto no dirigido 6: Control de servomotor con un ultrasonido
+Terminamos estos retos con el control de un servomotor con el ultrasonido. Tenemos que hacer exactemente lo mismo que con el anterior reto, mapear los valores del ultrasonido y el servo y escribir la posición de este respecto al mapeado. 
+
+Antes de nada, como ya sabemos, añadimos la librería del servo, las variables correspondientes de este, la librería del ultrasonido, sus variables, y la variable del mapeado, además de la declaración de ``triger`` y ``echo`` del ultrasonido, dándole un nombre también a este.
+
+En el ``void setup``, declaramos el pin del servomotor y, si queremos, iniciamos el monitor serie.
+
+En el ``void loop``, lo primero que ponemos es la adición de los valores correspondientes que lea el ultrasonido a su variable. Después, ponemos ``delay (1000)``, delay de 1 segundo. Posteriormente, realizamos el mapeado de los valores, quedando así: ``pos=map(lectura, 0, 350, 0, 180);.`` Ya, para terminar, le decimos al servo que se coloque en los grados que se indiquen a través del mapeado, metiendo entre los paréntesis el nombre de la variable donde hemos metido el mapeo, en este caso: ``manolito.write (pos);``. Ponemos un delay de 500 milisegundos o más y cerramos el código.  
 
 El código completo quedaría de la siguiente manera:
 
