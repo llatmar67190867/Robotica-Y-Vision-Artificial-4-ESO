@@ -338,6 +338,86 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 <img src="Imágenes/Diagramas de flujo/RETO NO DIRIGIDO 3.png" width="450" height="400" />
 </p>
 
+# Reto 7: Iniciación del servomotor
+En esta práctica, finalmente hemos comenzado a utilizar los servomotores. Estos son actuadores electromecánicos rotativos que son capaces de moverse y posicionarse en un ángulo específico de forma controlada, quedándose en esa posición hasta que se le indique que se vuelva a mover. Puede posicionarse en ángulos desde el 0 hasta 180 grados, por lo tanto, se tiene 181 valores. Este se controla desde uno de los pines PWM de la placa Arduino que ya conocemos más que de sobra. Tiene tres conexiones:
+
+·**Cable rojo:** Conectado al positivo/5V de Arduino.
+
+·**Cable naranja o blanco:** Conectado al pin de control correspondiente que hayamos elegido, importantísimo que sea PWM, si no no funcionará.
+
+·**Cable negro o marrón:** Conectado al negativo/GND de Arduino.
+
+Para poder utilizar el servomotor, tenemos que incluir su librería correspondiente al principio del código como ya sabemos, en este caso debemos colocar ``#Include <Servo.h>``. Posteriormente, debemos crear una variable para indentificar al servo, que la llamaremos como queramos. Para denominarla, debemos poner ``Servo`` y detrás el nombre que le queramos poner, por ejemplo ``Servo manolito;``. En este caso, el servo se llamará manolito. También podemos crear una variable para el pin en el que hemos colocado el servo, que la denominamos como queramos, dandole el número que queramos, importante que sea en uno con PWM, por ejemplo ``pinservo=3;``. 
+
+Posteriormente, pasamos al ``void setup``. En él, únicamente deberemos de colocar el siguiente comando: ``manolito.attach(pinservo);``. Este comando (``nombredetuservo.attach(pin o variable del servo)``) sirve para indicar en qué pin se encurntra el servomotor. Es exactamente igual que un ``pinMode``, solo que para el servo hay que indicarlo así. Es lo único que deberemos de indicar el el ``setup``
+
+Por último, tenemos nuestro queridísimo ``void loop``. En esta ocasión, le vamos a indicar al servo que se coloque en los grados 0, 90 y 180. Para eso, utilizamos el siguiente comando: ``manolito.write (0);``. Con esto, básicamente le decimos al servo que se coloque en ese grado. antes de ``.write``, debemos de poner el nombre que le hayamos dado a nuestro servo. Entre ``manolito.write`` y otro, ponemos un delay de mínimo un segundo para que se note que cambia de posición. Finalmente, cerramos llaves y comprobamos que el código esté correcto. 
+
+El código completo quedaría de la siguiente manera:
+
+<p align="center">
+<img src="Imágenes/Códigos/CÓDIGO RETO 7.PNG" width="450" height="400" />
+</p>
+
+Una imagen del montaje con la placa y el servo:
+
+<p align="center">
+<img src="Imágenes/Montajes/MONTAJE RETO 7.png" width="450" height="400" />
+</p>
+
+Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
+
+[![](https://img.youtube.com/vi/iaQQoBQWfp4/0.jpg)](https://www.youtube.com/watch?v=iaQQoBQWfp4)
+
+# Reto no dirigido 4: Avance progresivo de grados de un servomotor con el uso del comando "For"
+
+El código completo quedaría de la siguiente manera:
+
+<p align="center">
+<img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 4.PNG" width="450" height="400" />
+</p>
+
+El montaje es el mismo que en el reto 7, así que no hace falta mostrar nada. 
+
+Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
+
+[![](https://img.youtube.com/vi/lh7oWVTUD3k/0.jpg)](https://www.youtube.com/watch?v=lh7oWVTUD3k)
+
+# Reto no dirigido 5:
+
+El código completo quedaría de la siguiente manera:
+
+<p align="center">
+<img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 5.PNG" width="450" height="400" />
+</p>
+
+Una imagen del montaje con la placa y el servo:
+
+<p align="center">
+<img src="Imágenes/Montajes/MONTAJE RETO NO DIRIGIDO 5.PNG" width="450" height="400" />
+</p>
+
+Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
+
+[![](https://img.youtube.com/vi/Kdh4P1TnQ9A/0.jpg)](https://www.youtube.com/watch?v=Kdh4P1TnQ9A)
+
+# Reto no dirigido 6:
+
+El código completo quedaría de la siguiente manera:
+
+<p align="center">
+<img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 6.PNG" width="450" height="400" />
+</p>
+
+Una imagen del montaje con la placa y el servo:
+
+<p align="center">
+<img src="Imágenes/Montajes/MONTAJE RETO NO DIRIGIDO 6.jpg" width="450" height="400" />
+</p>
+
+Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
+
+[![](https://img.youtube.com/vi/a-Qhb8Z_9xA/0.jpg)](https://www.youtube.com/watch?v=a-Qhb8Z_9xA)
 
 
 
