@@ -370,6 +370,38 @@ Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cam
 [![](https://img.youtube.com/vi/iaQQoBQWfp4/0.jpg)](https://www.youtube.com/watch?v=iaQQoBQWfp4)
 
 # Reto no dirigido 4: Avance progresivo de grados de un servomotor con el uso del comando "For"
+En este reto, debíamos de conseguir que un servo avanzara de grado en grado, desde 0 hasta 180, y que luego retrocediera, desde 180 hasta 0. Para eso utilizamos la función ``for``. Este es un bucle dentro del ``void loop``, que realiza una acción dentro de unas condiciones. Su estructura sería la siguiente: 
+
+``for (pos=0; pos<=180; pos++){``
+
+``manolito.write (pos);`` 
+
+``delay (10);``
+
+``}``
+
+Se basa en un inicio del bucle, la condición que tiene que seguir para continuar el bucle y un incremento que tiene que realizar. En este caso inicia con ``pos=0``. ``pos`` es la variable donde guardamos la posición que posteriormente va a adoptar el servomotor. Posteriormente, va a continuar hasta que ``pos`` sea igual o menor que 180, concordando con ``pos<=180``, y finalmente va a provocar un incremento, que va a ser que a ``pos`` se le sume uno, concordando con ``pos++``. Ese ``++`` al final de ``pos`` sirve para sumarle 1 a algo. Posteriormente, dentro de las llaves del bucle, como vemos, indicamos ``manolito.write (pos);``, para que conforme suba ``pos`` vaya cambiando la posición del servo, y ``delay (10)``, para que haya un tiempo, aunque sea mínimo, en el que se note que cambia la posición del servo.
+
+Después, para hacer que retroceda, habría que hacerlo a la inversa:
+
+``for (pos=180; pos>=0; pos--){``
+
+``manolito.write (pos);`` 
+
+``delay (10);``
+
+``}``
+
+Ahora, hacemos que este bucle inicie cuando ``pos=180``, mantenemos el bucle hasta que ``pos`` sea mayor o igual que 0, y que se le reste 1 a ``pos`` cada vez, con ``pos--``, que esos ``--`` hacen lo mismo que ``++`` pero a la inversa, restando 1 a una variable. Después dentro de las llaves decimos que escriba la posición del servo respecto a ``pos`` y le ponemos ese pequeño delay. 
+
+Como añadir nuevo respecto al reto anterior antes del ``void setup``, solo añadimos la variable ``int pos=0``. 
+
+Después, en el ``void setup`` es igual que en el anterior
+
+Y, finalmente, en el ``void loop``, añadimos nuestros dos bucles ``for`` que he explicado antes.
+
+
+
 
 El código completo quedaría de la siguiente manera:
 
@@ -383,7 +415,7 @@ Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cam
 
 [![](https://img.youtube.com/vi/lh7oWVTUD3k/0.jpg)](https://www.youtube.com/watch?v=lh7oWVTUD3k)
 
-# Reto no dirigido 5:
+# Reto no dirigido 5: Control de servomotor con un potenciómetro
 
 El código completo quedaría de la siguiente manera:
 
@@ -391,7 +423,7 @@ El código completo quedaría de la siguiente manera:
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 5.PNG" width="450" height="400" />
 </p>
 
-Una imagen del montaje con la placa y el servo:
+Una imagen del montaje con la placa, el servo y el potenciómetro:
 
 <p align="center">
 <img src="Imágenes/Montajes/MONTAJE RETO NO DIRIGIDO 5.PNG" width="450" height="400" />
@@ -401,7 +433,7 @@ Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cam
 
 [![](https://img.youtube.com/vi/Kdh4P1TnQ9A/0.jpg)](https://www.youtube.com/watch?v=Kdh4P1TnQ9A)
 
-# Reto no dirigido 6:
+# Reto no dirigido 6: Control de servomotor con un ultrasonido
 
 El código completo quedaría de la siguiente manera:
 
@@ -409,7 +441,7 @@ El código completo quedaría de la siguiente manera:
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 6.PNG" width="450" height="400" />
 </p>
 
-Una imagen del montaje con la placa y el servo:
+Una imagen del montaje con la placa, el servo y el ultrasonido:
 
 <p align="center">
 <img src="Imágenes/Montajes/MONTAJE RETO NO DIRIGIDO 6.jpg" width="450" height="400" />
