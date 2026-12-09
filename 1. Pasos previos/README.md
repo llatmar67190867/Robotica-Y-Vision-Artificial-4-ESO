@@ -16,10 +16,18 @@ Después, tenemos el ``void loop()``. Aquí es donde realmente ejecutamos las ac
 <img src="Imágenes/CÓDIGO RETO 1.png" width="600" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 A continuación, procedo a explicar el montaje físico (en este caso en el simulador de Tinkercad) a partir de la siguiente imagen:
 
 <p align="center">
 <img src="Imágenes/MONTAJE RETO 1 ROBÓTICA.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Como podemos observar, los diodos tienen dos patillas. Fuera de la simulación, una patilla es más larga para distinguir el lado positivo (Ánodo) y la más corta para el negativo (Cátodo). Al ánodo conectamos el cable ya conectado al pin correspondiente de cada diodo, el cual da igual el orden. Al cátodo, conectamos la resistencia, un pequeño componente electrónico que sirve para que el diodo tenga una sobrecarga y pueda estropearse, opone resistencia, como dice su nombre. La resistencia la medimos en Ohmios (Ω).  Podemos hacer el montaje con dos resistencias, cada una conectada a un diodo, pero también se pude hacer con solo una, como he decidido yo hacerlo. De la placa de Arduino tenemos que sacar un cable del pin GND (tierra-negativo), que debemos conectar a las resistencias o a la línea de pines negativa de la protoboard, que esta nos ayuda a conectar de manera más fácil los componentes de nuestra práctica. Como observamos, se saca un cable de GND a la línea de pines negativos de la protoboard y ya de ahí se sacan los cables a los diodos. Finalmente, posterior a esto podemos ver un vídeo con el reto realizado y completado. Pulsa en la siguiente imagen para ver el vídeo.
@@ -31,6 +39,10 @@ Aquí podemos ver el diagrama de flujo del programa. Este, también conocido com
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 1.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Este reto corresponde al apartado 2 de la página con contenido y ayuda sobre Arduino que no proporcionó nuestro profesor. [Pincha aquí para más información]((https://kio4.com/arduino/2protoboard.htm))
@@ -69,6 +81,10 @@ Ahora, vemos a ver el código completo.
 <img src="Imágenes/CÓDIGO RETO 2 SIN PULLUP.png" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 
 Al principio del todo, he colocado las distintas variables que necesitaba para la práctica, siempre se ponen antes del ``void setup``. Posteriormente, he puesto el ``void setup``, declarando los pines de cada uno de los componentes. Después, el ``void loop``, en el que lo primero que tenemos que poner es el ``digitalRead``, para que esté todo el rato leyendo los valores del pulsador, y que lo meta en la variable ``pulsadorlectura``. Para finalizar, colocamos dos ``if``, uno que explica que, si el pulsador se encuentra en ``LOW``, los diodos deben estar encendidos, y otro que es al revés. Después, ponemos nuestras correspondientes llaves y el programa está finalizado. Debemos empezar ya a tabular, que consiste en diferenciar qué parte del programa va con cual, insertando espacios. 
 
@@ -79,6 +95,10 @@ Ahora, procedemos a ver el montaje, ya para finalizar.
 <img src="Imágenes/MONTAJE RETO 2.png" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Como podemos observar, tenemos los mismos dos diodos que en la práctica anterior, solo que les hemos añadido el pulsador y una resistencia de protección. El pulsador tiene dos filas de pines, una fila la debemos conectar a la resistencia de protección (que debe de ir conectada al GND) junto con el pin al que vayamos a conectar el pulsador, y después la otra línea la debemos conectar al pin de 5V, que básicamente proporciona energía. Es un montaje muy sencillo para una práctica muy sencilla. Por aquí debajo dejo un vídeo donde se puede observar cómo funciona:
 
 
@@ -86,6 +106,10 @@ Como podemos observar, tenemos los mismos dos diodos que en la práctica anterio
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 2.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Este reto corresponde al apartado 3 de la página con contenido y ayuda sobre Arduino que no proporcionó nuestro profesor. [Pincha aquí para más información](https://kio4.com/arduino/3entradasalida.htm)
@@ -108,10 +132,18 @@ Así quedaría finalmente el código:
 <img src="Imágenes/CÓDIGO RETO 3.png" width="400" height="450" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Aquí podemos ver el montaje del reto:
 
 <p align="center">
 <img src="Imágenes/MONTAJE RETO 3 Y 4.jpg" width="500" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Y aquí tenemos un vídeo de cómo funciona el montaje y cómo se ven en el monitor serie los valores del potenciómetro:
@@ -122,6 +154,10 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 3.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Este reto corresponde al apartado 5 de la página con contenido y ayuda sobre Arduino que no proporcionó nuestro profesor. [Pincha aquí para más información](https://kio4.com/arduino/5potenciometro.htm)
@@ -138,6 +174,10 @@ Aquí debajo vemos el código completo de cómo quedaría:
 <img src="Imágenes/CÓDIGO RETO 4.PNG" width="400" height="450" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 No muestro el montaje en este caso porque es el mismo que el del reto 3, se puede ver más arriba.
 
 Y aquí un vídeo de como funciona con el monitor serie:
@@ -148,6 +188,10 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 4.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 
@@ -171,10 +215,18 @@ Aquí podemos ver cómo quedaría el código completo:
 <img src="Imágenes/CÓDIGO RETO 5.PNG" width="400" height="450" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 También observamos el montaje del reto:
 
 <p align="center">
 <img src="Imágenes/MONTAJE RETO 5.jpg" width="500" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Y por aquí un vídeo del montaje y del LED variando su luminosidad girando el potenciómetro:
@@ -185,6 +237,10 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 5.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 
@@ -203,11 +259,23 @@ Por aquí podemos ver el código completo de nuestro reto:
 </p>
 
 <p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
 <img src="Imágenes/CÓDIGO RETO NO DIRIGIDO 1.1.png" width="400" height="450" />
 </p>
 
 <p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
+<p align="center">
 <img src="Imágenes/CÓDIGO RETO NO DIRIGIDO 1.2.png" width="400" height="450" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Vamos a ir paso a paso:
@@ -222,6 +290,10 @@ Por aquí podemos ver una foto del montaje del reto:
 
 <p align="center">
 <img src="Imágenes/MONTAJE RETO NO DIRIGIDO 1.jpg" width="500" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Y por aquí la grabación del mismo:
@@ -260,10 +332,18 @@ Aquí podemos ver una foto del mismo en el que se pueden ver los diferentes coma
 <img src="Imágenes/Códigos/CÓDIGO RETO 6.png" width="400" height="500" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Después, una imagen del montaje del reto:
 
 <p align="center">
 <img src="Imágenes/MONTAJE RETO 6 Y RETO NO DIRIGIDO 3.jpg" width="500" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Y por aquí un vídeo del funcionamiento en vivo del reto: 
@@ -274,6 +354,10 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 6.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 
@@ -294,6 +378,10 @@ Aquí tenemos una imagen del código completo:
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 3.png" width="400" height="500" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Y un vídeo del funcionamiento de la práctica:
 
 [![](https://img.youtube.com/vi/SiIxkbmg7vo/0.jpg)](https://www.youtube.com/watch?v=SiIxkbmg7vo)
@@ -302,6 +390,10 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/RETO NO DIRIGIDO 2.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 
@@ -322,10 +414,18 @@ Debajo podemos ver el código de esta práctica:
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 2.png" width="400" height="500" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Aquí tenemos una imagen del montaje de la práctica: 
 
 <p align="center">
 <img src="Imágenes/MONTAJE RETO NO DIRIGIDO 2.jpg" width="500" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 Un vídeo del funcionamiento de la misma: 
@@ -336,6 +436,10 @@ Aquí vemos finalmente el diagrama de flujo del programa:
 
 <p align="center">
 <img src="Imágenes/Diagramas de flujo/RETO NO DIRIGIDO 3.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 # Reto 7: Iniciación del servomotor
@@ -359,15 +463,33 @@ El código completo quedaría de la siguiente manera:
 <img src="Imágenes/Códigos/CÓDIGO RETO 7.PNG" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Una imagen del montaje con la placa y el servo:
 
 <p align="center">
 <img src="Imágenes/Montajes/MONTAJE RETO 7.png" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
 
 [![](https://img.youtube.com/vi/iaQQoBQWfp4/0.jpg)](https://www.youtube.com/watch?v=iaQQoBQWfp4)
+
+Aquí vemos finalmente el diagrama de flujo del programa:
+
+<p align="center">
+<img src="Imágenes/Diagramas de flujo/DIAGRAMA RETO 7.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 # Reto no dirigido 4: Avance progresivo de grados de un servomotor con el uso del comando "For"
 En este reto, debíamos de conseguir que un servo avanzara de grado en grado, desde 0 hasta 180, y que luego retrocediera, desde 180 hasta 0. Para eso utilizamos la función ``for``. Este es un bucle dentro del ``void loop``, que realiza una acción dentro de unas condiciones. Su estructura sería la siguiente: 
@@ -400,13 +522,14 @@ Después, en el ``void setup`` es igual que en el anterior.
 
 Y, finalmente, en el ``void loop``, añadimos nuestros dos bucles ``for`` que he explicado antes.
 
-
-
-
 El código completo quedaría de la siguiente manera:
 
 <p align="center">
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 4.PNG" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
 </p>
 
 El montaje es el mismo que en el reto 7, así que no hace falta mostrar nada. 
@@ -414,6 +537,16 @@ El montaje es el mismo que en el reto 7, así que no hace falta mostrar nada.
 Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
 
 [![](https://img.youtube.com/vi/lh7oWVTUD3k/0.jpg)](https://www.youtube.com/watch?v=lh7oWVTUD3k)
+
+Aquí vemos finalmente el diagrama de flujo del programa:
+
+<p align="center">
+<img src="Imágenes/Diagramas de flujo/RETO NO DIRIGIDO 4.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 # Reto no dirigido 5: Control de servomotor con un potenciómetro
 Estos dos últimos retos no dirigidos son bastante sencillos. En este, debemos controlar un servomotor a través de un potenciómetro, con el mapeado, elementos que ya conocemos, así que su explicación será rápida. Como ya sabemos, el mapeado transforma los valores del servomotor, en este caso, respecto a los valores del potenciómetro, por lo tanto, conforme vaya aumentando o disminuyendo los valores del potenciómetro, los grados del servomotor harán lo mismo.
@@ -430,15 +563,33 @@ El código completo quedaría de la siguiente manera:
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 5.PNG" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Una imagen del montaje con la placa, el servo y el potenciómetro:
 
 <p align="center">
 <img src="Imágenes/Montajes/MONTAJE RETO NO DIRIGIDO 5.PNG" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
 
 [![](https://img.youtube.com/vi/Kdh4P1TnQ9A/0.jpg)](https://www.youtube.com/watch?v=Kdh4P1TnQ9A)
+
+Aquí vemos finalmente el diagrama de flujo del programa:
+
+<p align="center">
+<img src="Imágenes/Diagramas de flujo/RETO NO DIRIGIDO 5.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 # Reto no dirigido 6: Control de servomotor con un ultrasonido
 Terminamos estos retos con el control de un servomotor con el ultrasonido. Tenemos que hacer exactemente lo mismo que con el anterior reto, mapear los valores del ultrasonido y el servo y escribir la posición de este respecto al mapeado. 
@@ -455,15 +606,32 @@ El código completo quedaría de la siguiente manera:
 <img src="Imágenes/Códigos/CÓDIGO RETO NO DIRIGIDO 6.PNG" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Una imagen del montaje con la placa, el servo y el ultrasonido:
 
 <p align="center">
 <img src="Imágenes/Montajes/MONTAJE RETO NO DIRIGIDO 6.jpg" width="450" height="400" />
 </p>
 
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
+
 Y un vídeo en el que se puede observar el montaje y el funcionamiento, como cambia de posición el servomotor:
 
 [![](https://img.youtube.com/vi/a-Qhb8Z_9xA/0.jpg)](https://www.youtube.com/watch?v=a-Qhb8Z_9xA)
 
+Aquí vemos finalmente el diagrama de flujo del programa:
+
+<p align="center">
+<img src="Imágenes/Diagramas de flujo/RETO NO DIRIGIDO 6.png" width="450" height="400" />
+</p>
+
+<p align="center">
+Lorenzo Manuel Latorre Martínez-Dominio Público
+</p>
 
 
